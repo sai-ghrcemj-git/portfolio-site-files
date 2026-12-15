@@ -1,0 +1,395 @@
+{
+  "meta": {
+    "title": "Dr. SAIRAM MISHRA | Associate Professor",
+    "description": "Teaching, research and publications of Dr. SAIRAM MISHRA.",
+    "footer": "Built with Next.js"
+  },
+  "theme": {
+    "primary": "#1e40af",
+    "accent": "#f59e0b",
+    "background": "light",
+    "font": "modern",
+    "layout": "classic",
+    "rounded": true,
+    "effect3d": "none",
+    "spline": ""
+  },
+  "profile": {
+    "name": "Dr. SAIRAM MISHRA",
+    "role": "Assistant Professor, Electrical Engineering",
+    "institution": "GH RAISONI COLLEGE OF ENGINEERING AND MANAGEMENT",
+    "tagline": "I teach Electrical Engineering Subjects like Basic electrical, network Theory, Power Electronics, Electric Vehicle etc. I help students turn ideas into working projects.",
+    "photo": "/profile.jpg",
+    "email": "ananya.rao@example.edu",
+    "phone": "+91-9853377080",
+    "location": "Jalgaon, India",
+    "ctaText": "Get in touch",
+    "ctaLink": "#contact",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "www.linkedin.com/in/dr-sairam-mishra-b264b0326"
+      },
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?user=_iHs62QAAAAJ&hl=en"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "about",
+      "type": "text",
+      "title": "About Me",
+      "visible": true,
+      "body": "I have 12 years of teaching experience in undergraduate and postgraduate computer science. My classes focus on hands-on learning: every concept is followed by a small project.\n\nOutside the classroom I mentor student teams for hackathons and coordinate the department's AI club.",
+      "items": []
+    },
+    {
+      "id": "research",
+      "type": "tags",
+      "title": "Research Interests",
+      "visible": true,
+      "body": "",
+      "items": [
+        "Machine Learning",
+        "ML Application in Power System",
+        "Power Quality Study",
+        "Islanding Detection"
+      ]
+    },
+    {
+      "id": "experience",
+      "type": "timeline",
+      "title": "Experience",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Assistant Professor",
+          "subtitle": "GH RAISONI COLLEGE OF ENGINEERING AND MANAGEMENT",
+          "period": "SEP, 2025 - Present",
+          "description": "Teach BEE, EV."
+        },
+        {
+          "title": "Assistant Professor",
+          "subtitle": "Capital Engineering College",
+          "period": "JAN, 2026 - AUG, 2026",
+          "description": "Taught Network Theory, control System, Power Electronics etc."
+        },
+        {
+          "title": "Senior Research Fellow",
+          "subtitle": "CSIR, HRDG, INDIA",
+          "period": "MAY, 2024, DEC, 2025",
+          "description": "Research Work."
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "type": "timeline",
+      "title": "Education",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Ph.D. in Electrical Engineering",
+          "subtitle": "S'O'A University",
+          "period": "2025",
+          "description": "Thesis on Islanding Detection and Power Quality disturbance Classification"
+        },
+        {
+          "title": "M.Tech in Power Electronics",
+          "subtitle": "IGIT, Sarang, BPUT",
+          "period": "2018",
+          "description": ""
+        },
+        {
+          "title": "B.Tech in Electrical Engineering",
+          "subtitle": "S'O'A University",
+          "period": "2014",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "courses",
+      "type": "cards",
+      "title": "Courses I Teach",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Basic Electrical Engineering",
+          "description": "Basics of electric and magnetic circuits with both DC and AC concepts.",
+          "link": "",
+          "tags": [
+            "B.Tech",
+            "Semester 3"
+          ]
+        },
+        {
+          "title": "Machine Learning",
+          "description": "Supervised and unsupervised learning with weekly Python labs.",
+          "link": "",
+          "tags": [
+            "B.Tech",
+            "Semester 6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "publications",
+      "type": "list",
+      "title": "Publications",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Islanding Detection of Distributed Generation using Rotation Double Random Forest",
+          "subtitle": "2025 International Conference on Power Electronics and Energy (ICPEE)",
+          "year": "2025",
+          "link": ""
+        },
+        {
+          "title": "Fault diagnosis of renewable energy integrated Power System: Deep Transfer Learning Approach",
+          "subtitle": "2025 International Conference on Power Electronics and Energy (ICPEE)",
+          "year": "2025",
+          "link": ""
+        },
+        {
+          "title": "Optimized Random Forest Classifier Using Particle Swarm Optimization for Accurate Fault Detection and Classification in Transmission Systems",
+          "subtitle": "2025 International Conference on Power Electronics and Energy (ICPEE)",
+          "year": "2025",
+          "link": ""
+        },
+        {
+          "title": "Fault Detection and Classification of Transmission Lines Using Oblique Decision Tree",
+          "subtitle": "2026 IEEE North-East India International Energy Conversion Conference and Exhibition (NE-IECCE)",
+          "year": "2026",
+          "link": ""
+        },
+        {
+          "title": "An Energy-Based Intelligent Protection Framework for Wind Integrated Transmission Lines Using EMD and Ensemble learning",
+          "subtitle": "2026 IEEE North-East India International Energy Conversion Conference and Exhibition (NE-IECCE)",
+          "year": "2026",
+          "link": ""
+        },
+        {
+          "title": "Enhanced microgrid islanding detection using optimized deep convolutional neural networks and Markov transition fields",
+          "subtitle": "IEEE Access",
+          "year": "2025",
+          "link": ""
+        },
+        {
+          "title": "OPTIMIZED ENSEMBLE LEARNING FOR FAULT DETECTION IN WIND FARM--INTEGRATED POWER SYSTEMS USING GREY WOLF OPTIMIZATION",
+          "subtitle": "International Journal of Energy for a Clean Environment",
+          "year": "2025",
+          "link": ""
+        },
+        {
+          "title": "Novel hybrid arithmetic optimization algorithm-recursive least square approach for power system harmonic estimation",
+          "subtitle": "International Journal of Emerging Electric Power Systems",
+          "year": "2025",
+          "link": ""
+        },
+        {
+          "title": "Design of novel UPFC based damping controller for solar PV integrated power system using arithmetic optimization algorithm",
+          "subtitle": "International Journal of Emerging Electric Power Systems",
+          "year": "2025",
+          "link": ""
+        },
+        {
+          "title": "Islanding detection and power quality diagnosis of wind power integrated microgrid with reduced feature trained novel optimized random decision forest",
+          "subtitle": "International Journal of Energy Research",
+          "year": "2024",
+          "link": ""
+        },
+        {
+          "title": "PQ event identification in PV-wind based distribution network with variational mode decomposition and novel feature enabled random forest classifier",
+          "subtitle": "International Journal of Emerging Electric Power Systems",
+          "year": "2024",
+          "link": ""
+        },
+        {
+          "title": "Islanding detection and power quality disturbance classification in multi DG based microgrid using down sampling empirical mode decomposition and multilayer neural network",
+          "subtitle": "International Journal of Emerging Electric Power Systems",
+          "year": "2024",
+          "link": ""
+        },
+        {
+          "title": "Real time intelligent detection of PQ disturbances with variational mode energy features and hybrid optimized light GBM classifier",
+          "subtitle": "IEEE Access",
+          "year": "2024",
+          "link": ""
+        },
+        {
+          "title": "Dynamic power quality disturbance classification in grid-integrated PV systems: Leveraging clark transformed modal voltage and subspace weighted KNN",
+          "subtitle": "IEEE Access",
+          "year": "2024",
+          "link": ""
+        },
+        {
+          "title": "Structural approach to convolutional neural network trained with novel scaled matrix image for pseudo real-time power quality event monitoring",
+          "subtitle": "IEEE Access",
+          "year": "2024",
+          "link": ""
+        },
+        {
+          "title": "Wavelet-Based ensembled intelligent technique for a better quality of fault detection and classification in AC microgrids",
+          "subtitle": "Energy Conversion and Management: X",
+          "year": "2024",
+          "link": ""
+        },
+        {
+          "title": "2D-convolutional neural network based fault detection and classification of transmission lines using scalogram images",
+          "subtitle": "Heliyon",
+          "year": "2024",
+          "link": ""
+        },
+        {
+          "title": "Islanding detection in PV-integrated microgrid using Deep convolutional neural Network and Constant Q Transform",
+          "subtitle": "2024 IEEE 4th International Conference on Sustainable Energy and Future Electric Transportation (SEFET)",
+          "year": "2024",
+          "link": ""
+        },
+        {
+          "title": "High Impedance Fault Identification Using STransform and 2D-CNN Approach for PV Integrated Micro-grid",
+          "subtitle": "2024 IEEE 4th International Conference on Sustainable Energy and Future Electric Transportation (SEFET)",
+          "year": "2024",
+          "link": ""
+        },
+        {
+          "title": "A comparative study of ann and knn for power system disturbance classification",
+          "subtitle": "2024 3rd Odisha International Conference on Electrical Power Engineering, Communication and Computing Technology (ODICON)",
+          "year": "2024",
+          "link": ""
+        },
+        {
+          "title": "AlexNet-Microgrid: Advanced Deep Learning for Islanding Detection in Microgrids",
+          "subtitle": "2024 3rd Odisha International Conference on Electrical Power Engineering, Communication and Computing Technology (ODICON)",
+          "year": "2024",
+          "link": ""
+        },
+        {
+          "title": "Optimal harmonic estimation in renewable integrated power system using grasshopper optimisation algorithm and recursive least square approach",
+          "subtitle": "TENCON 2024-2024 IEEE Region 10 Conference",
+          "year": "2024",
+          "link": ""
+        },
+        {
+          "title": "An Intelligent Fault Detection Scheme for AC Microgrid: Based on Multilayer Perceptron",
+          "subtitle": "TENCON 2024-2024 IEEE Region 10 Conference",
+          "year": "2024",
+          "link": ""
+        },
+        {
+          "title": "A Novel Signal Processing and Deep Learning Approach for Fault Diagnosis in Grid Integrated AC Microgrid",
+          "subtitle": "2024 IEEE International Conference on Power Electronics, Drives and Energy Systems (PEDES)",
+          "year": "2024",
+          "link": ""
+        },
+        {
+          "title": "A Novel Hybrid Harmonic Estimation Technique Based on Recursive Least Square and Artificial Protozoa Optimizer",
+          "subtitle": "2024 IEEE International Conference on Power Electronics, Drives and Energy Systems (PEDES)",
+          "year": "2024",
+          "link": ""
+        },
+        {
+          "title": "Fault detection and classification in transmission lines using boosted decision tree",
+          "subtitle": "2023 International Conference in Advances in Power, Signal, and Information Technology (APSIT)",
+          "year": "2023",
+          "link": ""
+        },
+        {
+          "title": "Harmonic Estimation of Modern Power System Using Improved Grey Wolf Optimization-Based Recursive Least Square Approach",
+          "subtitle": "2023 5th International Conference on Energy, Power and Environment: Towards Flexible Green Energy Technologies (ICEPE)",
+          "year": "2023",
+          "link": ""
+        },
+        {
+          "title": "Power System Harmonic Estimation using Whale Optimization Algorithm and Least Square Approach",
+          "subtitle": "2023 Innovations in Power and Advanced Computing Technologies (i-PACT)",
+          "year": "2023",
+          "link": ""
+        },
+        {
+          "title": "Comparative Analysis of Islanding Detection in Grid connected Distributed Generation with Variants of Decision Tree Approach",
+          "subtitle": "2023 Innovations in Power and Advanced Computing Technologies (i-PACT)",
+          "year": "2023",
+          "link": ""
+        },
+        {
+          "title": "A novel hybrid downsampling and optimized random forest approach for islanding detection and non-islanding power quality events classification in distributed generation integrated system",
+          "subtitle": "IET Renewable Power Generation",
+          "year": "2021",
+          "link": ""
+        },
+        {
+          "title": "Differential Protection of Microgrid using Signal Processing Approach",
+          "subtitle": "2021 International Conference in Advances in Power, Signal, and Information Technology (APSIT)",
+          "year": "2021",
+          "link": ""
+        },
+        {
+          "title": "Islanding detection with empirical mode decomposition and random subspace oriented K th nearest neighbour",
+          "subtitle": "2021 International Conference in Advances in Power, Signal, and Information Technology (APSIT)",
+          "year": "2021",
+          "link": ""
+        },
+        {
+          "title": "Fault detection in transmission line using empirical mode decomposition and high speed decision tree",
+          "subtitle": "2021 Innovations in Power and Advanced Computing Technologies (i-PACT)",
+          "year": "2021",
+          "link": ""
+        },
+        {
+          "title": "Islanding Detection of PV-based Microgrid based on Empirical Mode Decomposition and Decision Tree",
+          "subtitle": "2021 Innovations in Power and Advanced Computing Technologies (i-PACT)",
+          "year": "2021",
+          "link": ""
+        },
+        {
+          "title": "Island detection of microgrid using EMD and random forest classifier",
+          "subtitle": "2020 International Conference on Computational Intelligence for Smart Power System and Sustainable Energy (CISPSSE)",
+          "year": "2020",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "highlights",
+      "type": "stats",
+      "title": "Highlights",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "value": "12+",
+          "label": "Years teaching"
+        },
+        {
+          "value": "1500+",
+          "label": "Students taught"
+        },
+        {
+          "value": "15",
+          "label": "Research papers"
+        },
+        {
+          "value": "40",
+          "label": "Projects guided"
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "title": "Contact",
+      "visible": true,
+      "body": "Happy to talk about collaborations, guest lectures and student projects.",
+      "items": []
+    }
+  ]
+}
